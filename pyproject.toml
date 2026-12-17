@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-flight-case-shipping-weight-battery-packer"
+version = "1.0.0"
+description = "Zero-dependency Python flight-case volumetric weight, UN3480/UN3481 battery split-box, <=30% SoC CAO vs sea containerization & 48-pt pre-pack checker for Unitree fleets"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "unitree-g1", "unitree-r1", "unitree-go2", "unitree-b2", "flight-case", "volumetric-weight", "un3480", "un3481", "python"]
+
+[project.scripts]
+unitree-flight-packer = "unitree_flight_packer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

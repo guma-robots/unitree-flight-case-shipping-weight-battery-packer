@@ -1,0 +1,28 @@
+{
+  "consignment_id": "go2_edu_berlin_air_pass_2026",
+  "shipping_mode": "air_cao",
+  "volumetric_divisor": 6000.0,
+  "freight_rate_mode": "user_forwarder_quote",
+  "user_quote_per_kg_usd": 8.0,
+  "fleet_purpose": "lab_research",
+  "un383_report_ready": true,
+  "msds_ready": true,
+  "preowned_fleet": true,
+  "prepack_48pt_check_ok": true,
+  "crates": [
+    {
+      "crate_id": "case_go2_edu_01",
+      "platform": "go2",
+      "qty": 2,
+      "length_cm": 78.0,
+      "width_cm": 48.0,
+      "height_cm": 44.0,
+      "gross_weight_kg": 26.0,
+      "foam_cradle_locked": true,
+      "installed_battery_count": 2,
+      "spare_battery_count_in_case": 0,
+      "battery_wh": 295.0,
+      "battery_soc_pct": 27.0
+    }
+  ]
+}
