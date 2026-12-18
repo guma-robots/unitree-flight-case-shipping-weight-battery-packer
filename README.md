@@ -1,5 +1,11 @@
 # unitree-flight-case-shipping-weight-battery-packer
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) — live Shanghai bench-test video & battery health logs
+> **Custom Enterprise Dev & Shanghai Tech Tour**: [**Global Event Touring & Custom Integration Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 **Zero-dependency Python 3.9+ flight-case dimensional weight (`L * W * H / divisor`), cubic meters (`CBM`), `UN3480 / UN3481` lithium battery split-box rules, `<= 30% SoC` CAO air-freight vs ocean freight checking, and pre-pack 48-point checklist for Unitree `G1`, `R1`, `H1-2`, `Go2`, and `B2` shipments.**
 
 [中文说明 (README_zh.md)](README_zh.md) · [Bilingual Packing Rules](https://guma-robots.github.io/unitree-flight-case-shipping-weight-battery-packer/) · [GitHub Pages Guide](docs/PACKER_UN3480_GATES_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) · [JiFuBao 48-Pt Pre-Pack Inspection](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-flight-case-shipping-weight-battery-packer)
