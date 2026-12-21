@@ -1,9 +1,16 @@
 # unitree-flight-case-shipping-weight-battery-packer
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) — live Shanghai bench-test video & battery health logs
-> **Custom Enterprise Dev & Shanghai Tech Tour**: [**Global Event Touring & Custom Integration Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-flight-case-shipping-weight-battery-packer)
+> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | CN `400-160-6010` / Used `400-110-1606`
+> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer)
+> **Custom Dev & Shanghai Showroom**: [**Global Event Touring & Custom Fleet Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-flight-case-shipping-weight-battery-packer)
+
+| Quick Spec | Verified Engineering Scope |
+|---|---|
+| **Target Hardware** | Unitree G1 / R1 / Go2 / B2 flight cases & battery packs *(B2/B2-W standard IP67 != B2-Ex)* |
+| **Core Stack** | Gross weight, volumetric freight & UN38.3 battery separation planner |
+| **Local Verification** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 **Zero-dependency Python 3.9+ flight-case dimensional weight (`L * W * H / divisor`), cubic meters (`CBM`), `UN3480 / UN3481` lithium battery split-box rules, `<= 30% SoC` CAO air-freight vs ocean freight checking, and pre-pack 48-point checklist for Unitree `G1`, `R1`, `H1-2`, `Go2`, and `B2` shipments.**
